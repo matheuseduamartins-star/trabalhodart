@@ -1,0 +1,8 @@
+# Regras de análise do projeto.
+analyzer:
+  errors:
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - web/**
+    - windows/**

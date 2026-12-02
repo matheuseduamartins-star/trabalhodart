@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Niche Finder (modo demo)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "Niche Finder (com API key)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": ["--dart-define=YT_API_KEY=COLE_SUA_CHAVE_AQUI", "--dart-define=GEMINI_API_KEY=COLE_A_CHAVE_DO_GEMINI_AQUI"]
+    }
+  ]
+}
